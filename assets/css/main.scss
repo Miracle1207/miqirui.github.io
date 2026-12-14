@@ -148,6 +148,23 @@ h1:before, .anchor:before {
     background-color: #b83232;
 }
 
+.paper-box.paper-box-no-image {
+    display: block;
+
+    .paper-box-text {
+        max-width: 100%;
+        padding-left: 0;
+    }
+
+    .badge-inline {
+        position: static;
+        display: inline-block;
+        margin: 0 0 0.55em 0;
+        border-radius: 3px;
+        background-color: #155480;
+    }
+}
+
 
 /* ==========================================================================
    HERO TAGLINE
@@ -761,6 +778,50 @@ body {
 
     .masthead__menu-item--lg {
         padding-right: 1.1em;
+    }
+}
+
+
+/* ==========================================================================
+   NEWS COLLAPSE TOGGLE
+   ========================================================================== */
+
+.news-toggle-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35em;
+    margin: 0.35em 0 0.9em;
+    padding: 0.3em 0.95em;
+    background: #edf6ff;
+    color: #155480;
+    border: 1px solid rgba(47, 111, 159, 0.24);
+    border-radius: 999px;
+    font-size: 0.8em;
+    font-weight: 500;
+    font-family: "Inter", sans-serif;
+    cursor: pointer;
+    transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+
+    &:hover {
+        background: #dceeff;
+        border-color: #2f6f9f;
+        color: #123f67;
+    }
+}
+
+.older-news-wrap {
+    display: none;
+    margin-top: 0.25em;
+    padding-top: 0.45em;
+    border-top: 1px dashed rgba(30, 64, 112, 0.16);
+
+    &.open {
+        display: block;
+    }
+
+    ul > li {
+        padding: 0.08em 0;
+        line-height: 1.75;
     }
 }
 

@@ -26,7 +26,7 @@ I am an Assistant Professor at the School of Computer Science and Artificial Int
 
 My technical background spans **multi-agent systems**,  **reinforcement learning**, **LLM-driven agents**, and **collective decision-making**. I have extensive experience in **AI for Economics**, particularly **agent-based economic decision-making**, a direction I began pursuing when this intersection was still relatively underexplored. The core motivation is straightforward: **<span class="highlight-blue">*real-world economic systems are inherently large-scale multi-agent systems, making them a natural domain for multi-agent AI*</span>.**
 
-<p class="highlight-announcement">🎉 我正在招收2026 fall 的硕士生，持续招收实习生，和未来入学的博士生。请对我们研究方向感兴趣的同学<a href="mailto:miqirui@mail.sufe.edu.cn">联系我</a>！</p>
+<p class="highlight-announcement">🎉 持续招收 RA（科研助理），和2027年及以后的硕博连读/硕士研究生。请对我们研究方向感兴趣的同学<a href="mailto:miqirui@mail.sufe.edu.cn">联系我</a>！</p>
 
 <span class='anchor' id='research-directions'></span>
 
@@ -101,7 +101,7 @@ My technical background spans **multi-agent systems**,  **reinforcement learning
 <div class="headline-news">
   <div class="headline-label">Highlight · Nov 2026</div>
   <h3>Released our paper <em><a href="https://arxiv.org/abs/2611.32663">Economic World Model</a></em> 🌍</h3>
-  <p>Preprint released on arXiv. We propose and formalize the <strong>Economic World Model (EWM)</strong>—an agent's internal representation of how an economic system works, enabling AI to simulate, predict, and optimize economic dynamics emerging from households, firms, and governments interacting through markets and institutions.</p>
+  <p>Preprint on arXiv—formalizing Economic World Models for simulating, predicting, and optimizing economic dynamics.</p>
   <div class="headline-links">
     <a href="https://arxiv.org/abs/2611.32663">Paper (arXiv) →</a>
   </div>
@@ -109,7 +109,7 @@ My technical background spans **multi-agent systems**,  **reinforcement learning
 <div class="headline-news">
   <div class="headline-label">Highlight · Nov 2026</div>
   <h3>Organized the <em>AI × Economics</em> and <em>Agentic Economics</em> Workshops</h3>
-  <p>In November 2026, I organized the <strong>AI × Economics Workshop</strong> at SUFE and the <strong>DAI 2026 Agentic Economics Workshop</strong> at City University of Hong Kong, as well as the <strong>Agent Social Simulation and Collective Intelligence</strong> forum at RLChina 2026, presenting our work on <em>Economic World Models</em>.</p>
+  <p>Organized workshops and forums at SUFE, DAI 2026 (Hong Kong), and RLChina 2026 (Shanghai).</p>
   <div class="headline-links">
     <a href="https://econworlds.org/activities/dai26-workshop/">DAI 2026 Workshop →</a>
     <a href="https://mp.weixin.qq.com/s/NEfe0HRM9kPtXGleYJo5zQ">AI × Economics Workshop →</a>
@@ -127,6 +127,11 @@ My technical background spans **multi-agent systems**,  **reinforcement learning
 - **2026.09**: Attended [**CCF CE 2026**](https://mp.weixin.qq.com/s/CxuIUgSz4Buh9ykN7amOXQ) at Tsinghua University and became a committee member of the **CCF Technical Committee on Computational Economics** (CCF 计算经济学专委).
 - **2026.05**: Successfully passed my Ph.D. defense at CASIA! 🎓
 - **2026.04**: Our paper [*Skill-Pro: Learning Reusable Skills from Experience via Non-Parametric PPO for LLM Agents*](https://arxiv.org/abs/2602.01869) was accepted to **ICML 2026 as Spotlight** (top 2.2%). ([ICML page](https://icml.cc/virtual/2026/poster/65830))
+
+<button type="button" class="news-toggle-btn" id="newsToggleBtn" onclick="toggleOlderNews()">Show earlier news (2024–2025) ▾</button>
+
+<div class="older-news-wrap" id="olderNewsWrap" markdown="1">
+
 - **2025.12**: Attended [NeurIPS 2025](https://neurips.cc/) in San Diego, United States.
 - **2025.11**: Attended the [5th Workshop on Network Economics and Game Theory](https://mp.weixin.qq.com/s/oSSoEfwzSyrEQmZ8h84Slw).
 - **2025.11**: Our paper was accepted to AAAI 2026: [*Think, Speak, Decide: Language-Augmented Multi-Agent Reinforcement Learning for Economic Decision-Making*](https://arxiv.org/abs/2511.12876).
@@ -145,12 +150,105 @@ My technical background spans **multi-agent systems**,  **reinforcement learning
 - **2024.10**: Started a visiting position in Prof. Bo An's group.
 - **2024.5**: Attended [AAMAS 2024](https://www.aamas2024-conference.auckland.ac.nz/) and gave an oral presentation.
 
+</div>
+
+<div class="poster-carousel-header">
+  <h2>🖼️ Featured Event Posters</h2>
+  <div class="poster-carousel-controls">
+    <button type="button" class="poster-carousel-btn" onclick="scrollPosterCarousel(-1)" aria-label="Scroll left">‹</button>
+    <button type="button" class="poster-carousel-btn" onclick="scrollPosterCarousel(1)" aria-label="Scroll right">›</button>
+  </div>
+</div>
+
+<div class="poster-carousel" id="posterCarousel">
+  <div class="poster-slide" onclick="openPosterLightbox('images/talks/poster_njau_2026.jpg', 'Buck Forum (卜凯论坛) · Nanjing Agricultural University (2026.12.10)', '')">
+    <div class="poster-slide-img"><img src="images/talks/poster_njau_2026.jpg" alt="Nanjing Agricultural University Talk Poster" loading="lazy"></div>
+    <div class="poster-slide-caption">
+      <div class="poster-slide-date">2026.12.10 · Invited</div>
+      <div class="poster-slide-title">Buck Forum · Nanjing Agricultural Univ.</div>
+    </div>
+  </div>
+  <div class="poster-slide" onclick="openPosterLightbox('images/talks/poster_dai_2026.png', 'DAI 2026 Agentic Economics Workshop · CityU Hong Kong (2026.11.29)', 'https://econworlds.org/activities/dai26-workshop/')">
+    <div class="poster-slide-img"><img src="images/talks/poster_dai_2026.png" alt="DAI 2026 Agentic Economics Workshop Poster" loading="lazy"></div>
+    <div class="poster-slide-caption">
+      <div class="poster-slide-date">2026.11.29 · Organizer</div>
+      <div class="poster-slide-title">DAI 2026 Agentic Economics Workshop</div>
+    </div>
+  </div>
+  <div class="poster-slide" onclick="openPosterLightbox('images/talks/poster_sufe_workshop_2026.png', 'AI × Economics Workshop · SUFE (2026.11.21)', 'https://mp.weixin.qq.com/s/NEfe0HRM9kPtXGleYJo5zQ')">
+    <div class="poster-slide-img"><img src="images/talks/poster_sufe_workshop_2026.png" alt="AI x Economics Workshop Poster" loading="lazy"></div>
+    <div class="poster-slide-caption">
+      <div class="poster-slide-date">2026.11.21 · Organizer</div>
+      <div class="poster-slide-title">AI × Economics Workshop (SUFE)</div>
+    </div>
+  </div>
+  <div class="poster-slide" onclick="openPosterLightbox('images/talks/poster_rlchina_2026.png', 'Agent Social Simulation and Collective Intelligence · RLChina 2026 (2026.11.07)', 'https://mp.weixin.qq.com/s/s-sLE1b_sZeUwNN3QFFC5A')">
+    <div class="poster-slide-img"><img src="images/talks/poster_rlchina_2026.png" alt="RLChina 2026 Forum Poster" loading="lazy"></div>
+    <div class="poster-slide-caption">
+      <div class="poster-slide-date">2026.11.07 · Organizer</div>
+      <div class="poster-slide-title">RLChina 2026 Social Simulation Forum</div>
+    </div>
+  </div>
+  <div class="poster-slide" onclick="openPosterLightbox('images/talks/poster_weihai_2026.jpg', '5th Intelligent Decision-Making Forum (第五届智能决策论坛) · Weihai (2026.09.19)', 'https://mp.weixin.qq.com/s/MxHqtXt2Eyqdy51BDyQPtw')">
+    <div class="poster-slide-img"><img src="images/talks/poster_weihai_2026.jpg" alt="5th Intelligent Decision-Making Forum Poster" loading="lazy"></div>
+    <div class="poster-slide-caption">
+      <div class="poster-slide-date">2026.09.19 · Invited</div>
+      <div class="poster-slide-title">5th Intelligent Decision-Making Forum</div>
+    </div>
+  </div>
+  <div class="poster-slide" onclick="openPosterLightbox('images/publications/shandong_talk.png', 'Dadao Forum · Shandong Institute of Business and Technology (2025.03)', '')">
+    <div class="poster-slide-img"><img src="images/publications/shandong_talk.png" alt="Dadao Forum Poster" loading="lazy"></div>
+    <div class="poster-slide-caption">
+      <div class="poster-slide-date">2025.03 · Invited</div>
+      <div class="poster-slide-title">Dadao Forum (SDIBT)</div>
+    </div>
+  </div>
+</div>
+
 
 
 
 <span class='anchor' id='selected-publications'></span>
 
 # 📝 Selected Publications  
+
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">Preprint 2026</div>
+      <img src='images/publications/ewm.png' alt="Economic World Model" width="100%">
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1">
+
+  **Economic World Model**
+
+  **Qirui Mi**, Yujia Ming, Bo Li, Haifeng Zhang
+
+  [Paper (arXiv)](https://arxiv.org/abs/2611.32663)
+
+  </div>
+</div>
+
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">Invited Survey 2026</div>
+      <img src='images/publications/survey2.png' alt="AI and Economic Agent Decision-Making Survey" width="100%">
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1">
+
+  **Artificial Intelligence and Economic Agent Decision-Making (*《人工智能与经济主体决策研究》*)**
+
+  **Qirui Mi**, Yuran Zhang, Heyang Ma, Pinyan Lu
+
+  *Annual Review of Economic Research* (*《经济学研究年评》*, eds. Yingyi Qian & Yang Yao), 2026.
+
+  [Paper (Zenodo)](https://doi.org/10.5281/zenodo.24394686)
+
+  </div>
+</div>
 
 <div class='paper-box'>
   <div class='paper-box-image'>
@@ -326,59 +424,6 @@ My technical background spans **multi-agent systems**,  **reinforcement learning
 
 # 🎤 Talks
 
-<div class="poster-carousel-header">
-  <h2>🖼️ Event Posters</h2>
-  <div class="poster-carousel-controls">
-    <button type="button" class="poster-carousel-btn" onclick="scrollPosterCarousel(-1)" aria-label="Scroll left">‹</button>
-    <button type="button" class="poster-carousel-btn" onclick="scrollPosterCarousel(1)" aria-label="Scroll right">›</button>
-  </div>
-</div>
-
-<div class="poster-carousel" id="posterCarousel">
-  <div class="poster-slide" onclick="openPosterLightbox('images/talks/poster_njau_2026.jpg', 'Buck Forum (卜凯论坛) · Nanjing Agricultural University (2026.12.10)', '')">
-    <div class="poster-slide-img"><img src="images/talks/poster_njau_2026.jpg" alt="Nanjing Agricultural University Talk Poster"></div>
-    <div class="poster-slide-caption">
-      <div class="poster-slide-date">2026.12.10 · Invited</div>
-      <div class="poster-slide-title">Buck Forum · Nanjing Agricultural Univ.</div>
-    </div>
-  </div>
-  <div class="poster-slide" onclick="openPosterLightbox('images/talks/poster_dai_2026.png', 'DAI 2026 Agentic Economics Workshop · CityU Hong Kong (2026.11.29)', 'https://econworlds.org/activities/dai26-workshop/')">
-    <div class="poster-slide-img"><img src="images/talks/poster_dai_2026.png" alt="DAI 2026 Agentic Economics Workshop Poster"></div>
-    <div class="poster-slide-caption">
-      <div class="poster-slide-date">2026.11.29 · Organizer</div>
-      <div class="poster-slide-title">DAI 2026 Agentic Economics Workshop</div>
-    </div>
-  </div>
-  <div class="poster-slide" onclick="openPosterLightbox('images/talks/poster_sufe_workshop_2026.jpg', 'AI × Economics Workshop · SUFE (2026.11.21)', 'https://mp.weixin.qq.com/s/NEfe0HRM9kPtXGleYJo5zQ')">
-    <div class="poster-slide-img"><img src="images/talks/poster_sufe_workshop_2026.jpg" alt="AI x Economics Workshop Poster"></div>
-    <div class="poster-slide-caption">
-      <div class="poster-slide-date">2026.11.21 · Organizer</div>
-      <div class="poster-slide-title">AI × Economics Workshop (SUFE)</div>
-    </div>
-  </div>
-  <div class="poster-slide" onclick="openPosterLightbox('images/talks/poster_rlchina_2026.jpg', 'Agent Social Simulation and Collective Intelligence · RLChina 2026 (2026.11.07)', 'https://mp.weixin.qq.com/s/s-sLE1b_sZeUwNN3QFFC5A')">
-    <div class="poster-slide-img"><img src="images/talks/poster_rlchina_2026.jpg" alt="RLChina 2026 Forum Poster"></div>
-    <div class="poster-slide-caption">
-      <div class="poster-slide-date">2026.11.07 · Organizer</div>
-      <div class="poster-slide-title">RLChina 2026 Social Simulation Forum</div>
-    </div>
-  </div>
-  <div class="poster-slide" onclick="openPosterLightbox('images/talks/poster_weihai_2026.jpg', '5th Intelligent Decision-Making Forum (第五届智能决策论坛) · Weihai (2026.09.19)', 'https://mp.weixin.qq.com/s/MxHqtXt2Eyqdy51BDyQPtw')">
-    <div class="poster-slide-img"><img src="images/talks/poster_weihai_2026.jpg" alt="5th Intelligent Decision-Making Forum Poster"></div>
-    <div class="poster-slide-caption">
-      <div class="poster-slide-date">2026.09.19 · Invited</div>
-      <div class="poster-slide-title">5th Intelligent Decision-Making Forum</div>
-    </div>
-  </div>
-  <div class="poster-slide" onclick="openPosterLightbox('images/publications/shandong_talk.png', 'Dadao Forum · Shandong Institute of Business and Technology (2025.03)', '')">
-    <div class="poster-slide-img"><img src="images/publications/shandong_talk.png" alt="Dadao Forum Poster"></div>
-    <div class="poster-slide-caption">
-      <div class="poster-slide-date">2025.03 · Invited</div>
-      <div class="poster-slide-title">Dadao Forum (SDIBT)</div>
-    </div>
-  </div>
-</div>
-
 - <span class="role-tag role-tag-invited">Invited</span>**Economic World Model**  
   Buck Forum, College of Economics and Management, Nanjing Agricultural University, 2026.12  
   *Invited by Prof. Bingbing Zhang's Group.* [<a href="javascript:void(0)" onclick="openPosterLightbox('images/talks/poster_njau_2026.jpg', 'Buck Forum · Nanjing Agricultural University (2026.12.10)', '')">poster</a>] [<a href="javascript:void(0)" onclick="openPosterLightbox('images/talks/photo_njau_2026.jpg', 'Economic World Model Talk · Nanjing Agricultural University (2026.12.10)', '')">photo</a>]
@@ -392,11 +437,11 @@ My technical background spans **multi-agent systems**,  **reinforcement learning
 
 - <span class="role-tag role-tag-organizer">Organizer</span>**Economic World Model: A Multi-Agent Research Paradigm for Predicting Economic Dynamics**  
   [AI × Economics Workshop](https://mp.weixin.qq.com/s/NEfe0HRM9kPtXGleYJo5zQ), School of Computing and Artificial Intelligence, Shanghai University of Finance and Economics (SUFE), 2026.11  
-  [[link](https://mp.weixin.qq.com/s/NEfe0HRM9kPtXGleYJo5zQ)] [<a href="javascript:void(0)" onclick="openPosterLightbox('images/talks/poster_sufe_workshop_2026.jpg', 'AI × Economics Workshop · SUFE (2026.11.21)', 'https://mp.weixin.qq.com/s/NEfe0HRM9kPtXGleYJo5zQ')">poster</a>]
+  [[link](https://mp.weixin.qq.com/s/NEfe0HRM9kPtXGleYJo5zQ)] [<a href="javascript:void(0)" onclick="openPosterLightbox('images/talks/poster_sufe_workshop_2026.png', 'AI × Economics Workshop · SUFE (2026.11.21)', 'https://mp.weixin.qq.com/s/NEfe0HRM9kPtXGleYJo5zQ')">poster</a>]
 
 - <span class="role-tag role-tag-organizer">Organizer</span>**Economic World Model: A Multi-Agent Paradigm for Economic Dynamics Prediction and Intelligent Decision-Making**  
   Agent Social Simulation and Collective Intelligence Forum, [RLChina 2026 (CCF Decision Intelligence Conference)](https://mp.weixin.qq.com/s/s-sLE1b_sZeUwNN3QFFC5A), Shanghai Jiao Tong University, 2026.11  
-  *Co-chaired with Prof. Zhiqiang Pu.* [[schedule](https://mp.weixin.qq.com/s/s-sLE1b_sZeUwNN3QFFC5A)] [<a href="javascript:void(0)" onclick="openPosterLightbox('images/talks/poster_rlchina_2026.jpg', 'RLChina 2026 — Agent Social Simulation and Collective Intelligence (2026.11.07)', 'https://mp.weixin.qq.com/s/s-sLE1b_sZeUwNN3QFFC5A')">poster</a>]
+  *Co-chaired with Prof. Zhiqiang Pu.* [[schedule](https://mp.weixin.qq.com/s/s-sLE1b_sZeUwNN3QFFC5A)] [<a href="javascript:void(0)" onclick="openPosterLightbox('images/talks/poster_rlchina_2026.png', 'RLChina 2026 — Agent Social Simulation and Collective Intelligence (2026.11.07)', 'https://mp.weixin.qq.com/s/s-sLE1b_sZeUwNN3QFFC5A')">poster</a>]
 
 - <span class="role-tag role-tag-invited">Invited</span>**AI-Driven Economic Agent Decision-Making**  
   Track 1: Collective Intelligent Decision-Making, [5th Intelligent Decision-Making Forum (第五届智能决策论坛)](https://mp.weixin.qq.com/s/MxHqtXt2Eyqdy51BDyQPtw), Weihai, 2026.09  
@@ -464,6 +509,13 @@ My technical background spans **multi-agent systems**,  **reinforcement learning
 </div>
 
 <script>
+function toggleOlderNews() {
+  var wrap = document.getElementById('olderNewsWrap');
+  var btn = document.getElementById('newsToggleBtn');
+  if (!wrap || !btn) return;
+  var isOpen = wrap.classList.toggle('open');
+  btn.textContent = isOpen ? 'Hide earlier news (2024–2025) ▴' : 'Show earlier news (2024–2025) ▾';
+}
 function scrollPosterCarousel(dir) {
   var el = document.getElementById('posterCarousel');
   if (el) el.scrollBy({ left: dir * 215, behavior: 'smooth' });
