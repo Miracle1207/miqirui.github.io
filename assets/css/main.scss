@@ -786,11 +786,21 @@ body {
    NEWS COLLAPSE TOGGLE
    ========================================================================== */
 
+.news-archive {
+    margin: 0.45em 0 1em;
+
+    > summary {
+        list-style: none;
+        &::-webkit-details-marker {
+            display: none;
+        }
+    }
+}
+
 .news-toggle-btn {
     display: inline-flex;
     align-items: center;
     gap: 0.35em;
-    margin: 0.35em 0 0.9em;
     padding: 0.3em 0.95em;
     background: #edf6ff;
     color: #155480;
@@ -810,14 +820,9 @@ body {
 }
 
 .older-news-wrap {
-    display: none;
-    margin-top: 0.25em;
+    margin-top: 0.55em;
     padding-top: 0.45em;
     border-top: 1px dashed rgba(30, 64, 112, 0.16);
-
-    &.open {
-        display: block;
-    }
 
     ul > li {
         padding: 0.08em 0;

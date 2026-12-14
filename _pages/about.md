@@ -125,13 +125,14 @@ My technical background spans **multi-agent systems**,  **reinforcement learning
 - **2026.11**: Elected as a founding committee member of the [**Technical Committee on Game Intelligence, Chinese Association of Automation (CAA)**](https://mp.weixin.qq.com/s/sTZrqO4Mx9ggMSZJp3Lp9w) (中国自动化学会博弈智能专委会第一届委员) at CAC 2026 in Beijing.
 - **2026.09**: Attended the [**5th Intelligent Decision-Making Forum**](https://mp.weixin.qq.com/s/MxHqtXt2Eyqdy51BDyQPtw) (第五届智能决策论坛) in Weihai and gave an invited talk on *AI-Driven Economic Agent Decision-Making*.
 - **2026.09**: Attended [**CCF CE 2026**](https://mp.weixin.qq.com/s/CxuIUgSz4Buh9ykN7amOXQ) at Tsinghua University and became a committee member of the **CCF Technical Committee on Computational Economics** (CCF 计算经济学专委).
+
+<details class="news-archive" style="margin: 0.45em 0 1em;">
+<summary class="news-toggle-btn" style="display:inline-flex;align-items:center;gap:0.35em;padding:0.3em 0.95em;background:#edf6ff;color:#155480;border:1px solid rgba(47,111,159,0.24);border-radius:999px;font-size:0.8em;font-weight:500;cursor:pointer;list-style:none;">Show earlier news (2024 – May 2026) ▾</summary>
+
+<div class="older-news-wrap" markdown="1">
+
 - **2026.05**: Successfully passed my Ph.D. defense at CASIA! 🎓
 - **2026.04**: Our paper [*Skill-Pro: Learning Reusable Skills from Experience via Non-Parametric PPO for LLM Agents*](https://arxiv.org/abs/2602.01869) was accepted to **ICML 2026 as Spotlight** (top 2.2%). ([ICML page](https://icml.cc/virtual/2026/poster/65830))
-
-<button type="button" class="news-toggle-btn" id="newsToggleBtn" onclick="toggleOlderNews()">Show earlier news (2024–2025) ▾</button>
-
-<div class="older-news-wrap" id="olderNewsWrap" markdown="1">
-
 - **2025.12**: Attended [NeurIPS 2025](https://neurips.cc/) in San Diego, United States.
 - **2025.11**: Attended the [5th Workshop on Network Economics and Game Theory](https://mp.weixin.qq.com/s/oSSoEfwzSyrEQmZ8h84Slw).
 - **2025.11**: Our paper was accepted to AAAI 2026: [*Think, Speak, Decide: Language-Augmented Multi-Agent Reinforcement Learning for Economic Decision-Making*](https://arxiv.org/abs/2511.12876).
@@ -151,6 +152,7 @@ My technical background spans **multi-agent systems**,  **reinforcement learning
 - **2024.5**: Attended [AAMAS 2024](https://www.aamas2024-conference.auckland.ac.nz/) and gave an oral presentation.
 
 </div>
+</details>
 
 <div class="poster-carousel-header">
   <h2>🖼️ Featured Event Posters</h2>
@@ -509,13 +511,6 @@ My technical background spans **multi-agent systems**,  **reinforcement learning
 </div>
 
 <script>
-function toggleOlderNews() {
-  var wrap = document.getElementById('olderNewsWrap');
-  var btn = document.getElementById('newsToggleBtn');
-  if (!wrap || !btn) return;
-  var isOpen = wrap.classList.toggle('open');
-  btn.textContent = isOpen ? 'Hide earlier news (2024–2025) ▴' : 'Show earlier news (2024–2025) ▾';
-}
 function scrollPosterCarousel(dir) {
   var el = document.getElementById('posterCarousel');
   if (el) el.scrollBy({ left: dir * 215, behavior: 'smooth' });
