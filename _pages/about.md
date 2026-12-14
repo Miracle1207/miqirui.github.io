@@ -24,7 +24,7 @@ redirect_from:
 </div>
 I am an Assistant Professor at the School of Computer Science and Artificial Intelligence, Shanghai University of Finance and Economics (SUFE), working with [Prof. Pinyan Lu](http://pinyanlu.com/). I completed my Ph.D. in 2026 at the Institute of Automation, Chinese Academy of Sciences (CASIA), working in [the Collective Decision Intelligence Lab](http://marl.ia.ac.cn/), supervised by [Prof. Jun Wang](http://www0.cs.ucl.ac.uk/staff/Jun.Wang/) and [Prof. Haifeng Zhang](https://pkuzhf.github.io/). During 2024–2025, I was a Visiting Ph.D. student at Nanyang Technological University (NTU), co-advised by [Prof. Bo An](https://personal.ntu.edu.sg/boan/). I closely collaborate with [Prof. Bo Li](https://liboecon.com/) from Peking University on research at the intersection of artificial intelligence and economics.
 
-My technical background spans **multi-agent systems**,  **reinforcement learning**, **LLM-driven agents**, and **collective decision-making**. I have extensive experience in **AI for Economics**, particularly **agent-based economic decision-making**, a direction I began pursuing when this intersection was still relatively underexplored. The core motivation is straightforward: **<span class="highlight-blue">*real-world economic systems are inherently large-scale multi-agent systems, making them a natural domain for multi-agent AI*</span>.**
+My technical background spans **multi-agent systems**,  **reinforcement learning**, **LLM-driven agents**, and **collective decision-making**. I have extensive experience in **AI for Economics**, particularly **agent-based economic decision-making**, a direction I began pursuing when this intersection was still relatively underexplored. The core motivation is straightforward: **<span class="highlight-blue">*real-world economic systems are inherently large-scale multi-agent systems, making them a natural domain for multi-agent AI*</span>.** I was awarded the **2026 Shanghai Natural Science Foundation (Rising-Star Program / 上海市启明星计划)** (~6% acceptance rate, 300/5,000).
 
 <p class="highlight-announcement">🎉 我正在招收2026 fall 的硕士生，持续招收实习生，和未来入学的博士生。请对我们研究方向感兴趣的同学<a href="mailto:miqirui@mail.sufe.edu.cn">联系我</a>！</p>
 
@@ -99,21 +99,34 @@ My technical background spans **multi-agent systems**,  **reinforcement learning
 # 🔥 News
 
 <div class="headline-news">
-  <div class="headline-label">Highlight · May 2026</div>
-  <h3>Successfully passed my PhD defense! 🎓</h3>
-  <p>A wonderful conclusion to five years of doctoral study at CASIA.</p>
+  <div class="headline-label">Highlight · Nov 2026</div>
+  <h3>Released our paper <em><a href="https://arxiv.org/abs/2611.32663">Economic World Model</a></em> 🌍</h3>
+  <p>Preprint released on arXiv. We propose and formalize the <strong>Economic World Model (EWM)</strong>—an agent's internal representation of how an economic system works, enabling AI to simulate, predict, and optimize economic dynamics emerging from households, firms, and governments interacting through markets and institutions.</p>
+  <div class="headline-links">
+    <a href="https://arxiv.org/abs/2611.32663">Paper (arXiv) →</a>
+  </div>
 </div>
 <div class="headline-news">
-  <div class="headline-label">Highlight · Apr 2026</div>
-  <h3>Skill-Pro accepted to ICML 2026 as Spotlight (top 2.2%)</h3>
-  <p>Learning reusable skills from experience via non-parametric PPO for LLM agents.</p>
+  <div class="headline-label">Highlight · Nov 2026</div>
+  <h3>Organized the <em>AI × Economics</em> and <em>Agentic Economics</em> Workshops</h3>
+  <p>In November 2026, I organized the <strong>AI × Economics Workshop</strong> at SUFE and the <strong>DAI 2026 Agentic Economics Workshop</strong> at City University of Hong Kong, as well as the <strong>Agent Social Simulation and Collective Intelligence</strong> forum at RLChina 2026, presenting our work on <em>Economic World Models</em>.</p>
   <div class="headline-links">
-    <a href="https://arxiv.org/abs/2602.01869">Paper →</a>
-    <a href="https://icml.cc/virtual/2026/poster/65830">ICML pages →</a>
+    <a href="https://econworlds.org/activities/dai26-workshop/">DAI 2026 Workshop →</a>
+    <a href="https://mp.weixin.qq.com/s/NEfe0HRM9kPtXGleYJo5zQ">AI × Economics Workshop →</a>
+    <a href="https://mp.weixin.qq.com/s/s-sLE1b_sZeUwNN3QFFC5A">RLChina 2026 →</a>
   </div>
 </div>
 
-
+- **2026.12**: Launched the [**AI × Economics Tutorial**](https://econworlds.org/tutorial) on EconWorlds, an open literature library, knowledge map, and survey framework for AI and Economics research.
+- **2026.12**: Released our paper [*Artificial Intelligence and Economic Agent Decision-Making*](https://doi.org/10.5281/zenodo.24394686) (*《人工智能与经济主体决策研究》*), co-authored with Prof. Pinyan Lu, invited by Prof. Yingyi Qian and Prof. Yang Yao for the *Annual Review of Economic Research* (*《经济学研究年评》*).
+- **2026.11**: Organized the [**DAI 2026 Agentic Economics Workshop**](https://econworlds.org/activities/dai26-workshop/) at City University of Hong Kong and gave a talk on *Economic World Model for Predicting Economic Dynamics*. ([Announcement](https://mp.weixin.qq.com/s/jJDeewhnS3_67P6SX4lovw))
+- **2026.11**: Organized the [**AI × Economics Workshop**](https://mp.weixin.qq.com/s/NEfe0HRM9kPtXGleYJo5zQ) at the School of Computing and Artificial Intelligence, SUFE, and presented *Economic World Model: A Multi-Agent Research Paradigm for Predicting Economic Dynamics*.
+- **2026.11**: Organized and chaired the **Agent Social Simulation and Collective Intelligence** forum at [**RLChina 2026**](https://mp.weixin.qq.com/s/s-sLE1b_sZeUwNN3QFFC5A) (SJTU, Shanghai) and gave a talk on *Economic World Models*.
+- **2026.11**: Elected as a founding committee member of the [**Technical Committee on Game Intelligence, Chinese Association of Automation (CAA)**](https://mp.weixin.qq.com/s/sTZrqO4Mx9ggMSZJp3Lp9w) (中国自动化学会博弈智能专委会第一届委员) at CAC 2026 in Beijing.
+- **2026.09**: Attended the [**5th Intelligent Decision-Making Forum**](https://mp.weixin.qq.com/s/MxHqtXt2Eyqdy51BDyQPtw) (第五届智能决策论坛) in Weihai and gave an invited talk on *AI-Driven Economic Agent Decision-Making*.
+- **2026.09**: Attended [**CCF CE 2026**](https://mp.weixin.qq.com/s/CxuIUgSz4Buh9ykN7amOXQ) at Tsinghua University and became a committee member of the **CCF Technical Committee on Computational Economics** (CCF 计算经济学专委).
+- **2026.05**: Successfully passed my Ph.D. defense at CASIA! 🎓
+- **2026.04**: Our paper [*Skill-Pro: Learning Reusable Skills from Experience via Non-Parametric PPO for LLM Agents*](https://arxiv.org/abs/2602.01869) was accepted to **ICML 2026 as Spotlight** (top 2.2%). ([ICML page](https://icml.cc/virtual/2026/poster/65830))
 - **2025.12**: Attended [NeurIPS 2025](https://neurips.cc/) in San Diego, United States.
 - **2025.11**: Attended the [5th Workshop on Network Economics and Game Theory](https://mp.weixin.qq.com/s/oSSoEfwzSyrEQmZ8h84Slw).
 - **2025.11**: Our paper was accepted to AAAI 2026: [*Think, Speak, Decide: Language-Augmented Multi-Agent Reinforcement Learning for Economic Decision-Making*](https://arxiv.org/abs/2511.12876).
@@ -301,46 +314,178 @@ My technical background spans **multi-agent systems**,  **reinforcement learning
 </div>
 
 
+<span class='anchor' id='community-service'></span>
+
+# 🏛️ Community Service
+
+- **Founding Committee Member**, Technical Committee on Game Intelligence, Chinese Association of Automation (CAA) (中国自动化学会博弈智能专委会第一届委员), 2026.11 – Present. [[link](https://mp.weixin.qq.com/s/sTZrqO4Mx9ggMSZJp3Lp9w)]
+- **Committee Member**, Technical Committee on Computational Economics, China Computer Federation (CCF) (CCF 计算经济学专委), 2026.09 – Present. [[link](https://mp.weixin.qq.com/s/CxuIUgSz4Buh9ykN7amOXQ)]
+
+
 <span class='anchor' id='invited-talks'></span>
 
-# 🎤 Invited Talks
+# 🎤 Talks
 
-- **AI Agents for Economic Decision-Making: Simulation and Policy Optimization**  
+<div class="poster-carousel-header">
+  <h2>🖼️ Event Posters</h2>
+  <div class="poster-carousel-controls">
+    <button type="button" class="poster-carousel-btn" onclick="scrollPosterCarousel(-1)" aria-label="Scroll left">‹</button>
+    <button type="button" class="poster-carousel-btn" onclick="scrollPosterCarousel(1)" aria-label="Scroll right">›</button>
+  </div>
+</div>
+
+<div class="poster-carousel" id="posterCarousel">
+  <div class="poster-slide" onclick="openPosterLightbox('images/talks/poster_njau_2026.jpg', 'Buck Forum (卜凯论坛) · Nanjing Agricultural University (2026.12.10)', '')">
+    <div class="poster-slide-img"><img src="images/talks/poster_njau_2026.jpg" alt="Nanjing Agricultural University Talk Poster"></div>
+    <div class="poster-slide-caption">
+      <div class="poster-slide-date">2026.12.10 · Invited</div>
+      <div class="poster-slide-title">Buck Forum · Nanjing Agricultural Univ.</div>
+    </div>
+  </div>
+  <div class="poster-slide" onclick="openPosterLightbox('images/talks/poster_dai_2026.png', 'DAI 2026 Agentic Economics Workshop · CityU Hong Kong (2026.11.29)', 'https://econworlds.org/activities/dai26-workshop/')">
+    <div class="poster-slide-img"><img src="images/talks/poster_dai_2026.png" alt="DAI 2026 Agentic Economics Workshop Poster"></div>
+    <div class="poster-slide-caption">
+      <div class="poster-slide-date">2026.11.29 · Organizer</div>
+      <div class="poster-slide-title">DAI 2026 Agentic Economics Workshop</div>
+    </div>
+  </div>
+  <div class="poster-slide" onclick="openPosterLightbox('images/talks/poster_sufe_workshop_2026.jpg', 'AI × Economics Workshop · SUFE (2026.11.21)', 'https://mp.weixin.qq.com/s/NEfe0HRM9kPtXGleYJo5zQ')">
+    <div class="poster-slide-img"><img src="images/talks/poster_sufe_workshop_2026.jpg" alt="AI x Economics Workshop Poster"></div>
+    <div class="poster-slide-caption">
+      <div class="poster-slide-date">2026.11.21 · Organizer</div>
+      <div class="poster-slide-title">AI × Economics Workshop (SUFE)</div>
+    </div>
+  </div>
+  <div class="poster-slide" onclick="openPosterLightbox('images/talks/poster_rlchina_2026.jpg', 'Agent Social Simulation and Collective Intelligence · RLChina 2026 (2026.11.07)', 'https://mp.weixin.qq.com/s/s-sLE1b_sZeUwNN3QFFC5A')">
+    <div class="poster-slide-img"><img src="images/talks/poster_rlchina_2026.jpg" alt="RLChina 2026 Forum Poster"></div>
+    <div class="poster-slide-caption">
+      <div class="poster-slide-date">2026.11.07 · Organizer</div>
+      <div class="poster-slide-title">RLChina 2026 Social Simulation Forum</div>
+    </div>
+  </div>
+  <div class="poster-slide" onclick="openPosterLightbox('images/talks/poster_weihai_2026.jpg', '5th Intelligent Decision-Making Forum (第五届智能决策论坛) · Weihai (2026.09.19)', 'https://mp.weixin.qq.com/s/MxHqtXt2Eyqdy51BDyQPtw')">
+    <div class="poster-slide-img"><img src="images/talks/poster_weihai_2026.jpg" alt="5th Intelligent Decision-Making Forum Poster"></div>
+    <div class="poster-slide-caption">
+      <div class="poster-slide-date">2026.09.19 · Invited</div>
+      <div class="poster-slide-title">5th Intelligent Decision-Making Forum</div>
+    </div>
+  </div>
+  <div class="poster-slide" onclick="openPosterLightbox('images/publications/shandong_talk.png', 'Dadao Forum · Shandong Institute of Business and Technology (2025.03)', '')">
+    <div class="poster-slide-img"><img src="images/publications/shandong_talk.png" alt="Dadao Forum Poster"></div>
+    <div class="poster-slide-caption">
+      <div class="poster-slide-date">2025.03 · Invited</div>
+      <div class="poster-slide-title">Dadao Forum (SDIBT)</div>
+    </div>
+  </div>
+</div>
+
+- <span class="role-tag role-tag-invited">Invited</span>**Economic World Model**  
+  Buck Forum, College of Economics and Management, Nanjing Agricultural University, 2026.12  
+  *Invited by Prof. Bingbing Zhang's Group.* [<a href="javascript:void(0)" onclick="openPosterLightbox('images/talks/poster_njau_2026.jpg', 'Buck Forum · Nanjing Agricultural University (2026.12.10)', '')">poster</a>] [<a href="javascript:void(0)" onclick="openPosterLightbox('images/talks/photo_njau_2026.jpg', 'Economic World Model Talk · Nanjing Agricultural University (2026.12.10)', '')">photo</a>]
+
+- <span class="role-tag role-tag-organizer">Organizer</span>**Economic World Model for Predicting Economic Dynamics**  
+  [Agentic Economics Workshop](https://econworlds.org/activities/dai26-workshop/), The 8th International Conference on Distributed Artificial Intelligence (DAI 2026), City University of Hong Kong, 2026.11  
+  *Organized with Pinyan Lu, Haifeng Zhang, Bo Li, and Renzhe Xu.* [[website](https://econworlds.org/activities/dai26-workshop/)] [[link](https://mp.weixin.qq.com/s/jJDeewhnS3_67P6SX4lovw)] [<a href="javascript:void(0)" onclick="openPosterLightbox('images/talks/poster_dai_2026.png', 'DAI 2026 Agentic Economics Workshop (2026.11.29)', 'https://econworlds.org/activities/dai26-workshop/')">poster</a>]
+
+- <span class="role-tag role-tag-invited">Invited</span>**Economic World Model**  
+  Invited Industry Seminar, Industrial Bank, 2026.11
+
+- <span class="role-tag role-tag-organizer">Organizer</span>**Economic World Model: A Multi-Agent Research Paradigm for Predicting Economic Dynamics**  
+  [AI × Economics Workshop](https://mp.weixin.qq.com/s/NEfe0HRM9kPtXGleYJo5zQ), School of Computing and Artificial Intelligence, Shanghai University of Finance and Economics (SUFE), 2026.11  
+  [[link](https://mp.weixin.qq.com/s/NEfe0HRM9kPtXGleYJo5zQ)] [<a href="javascript:void(0)" onclick="openPosterLightbox('images/talks/poster_sufe_workshop_2026.jpg', 'AI × Economics Workshop · SUFE (2026.11.21)', 'https://mp.weixin.qq.com/s/NEfe0HRM9kPtXGleYJo5zQ')">poster</a>]
+
+- <span class="role-tag role-tag-organizer">Organizer</span>**Economic World Model: A Multi-Agent Paradigm for Economic Dynamics Prediction and Intelligent Decision-Making**  
+  Agent Social Simulation and Collective Intelligence Forum, [RLChina 2026 (CCF Decision Intelligence Conference)](https://mp.weixin.qq.com/s/s-sLE1b_sZeUwNN3QFFC5A), Shanghai Jiao Tong University, 2026.11  
+  *Co-chaired with Prof. Zhiqiang Pu.* [[schedule](https://mp.weixin.qq.com/s/s-sLE1b_sZeUwNN3QFFC5A)] [<a href="javascript:void(0)" onclick="openPosterLightbox('images/talks/poster_rlchina_2026.jpg', 'RLChina 2026 — Agent Social Simulation and Collective Intelligence (2026.11.07)', 'https://mp.weixin.qq.com/s/s-sLE1b_sZeUwNN3QFFC5A')">poster</a>]
+
+- <span class="role-tag role-tag-invited">Invited</span>**AI-Driven Economic Agent Decision-Making**  
+  Track 1: Collective Intelligent Decision-Making, [5th Intelligent Decision-Making Forum (第五届智能决策论坛)](https://mp.weixin.qq.com/s/MxHqtXt2Eyqdy51BDyQPtw), Weihai, 2026.09  
+  *Invited by Prof. Zhiqiang Pu (CASIA).* [[recap](https://mp.weixin.qq.com/s/MxHqtXt2Eyqdy51BDyQPtw)] [[info](https://mp.weixin.qq.com/s/7Ni2HNkfTIe03_sIiZOvpA)] [<a href="javascript:void(0)" onclick="openPosterLightbox('images/talks/poster_weihai_2026.jpg', '5th Intelligent Decision-Making Forum (2026.09.19)', 'https://mp.weixin.qq.com/s/MxHqtXt2Eyqdy51BDyQPtw')">poster</a>]
+
+- <span class="role-tag role-tag-invited">Invited</span>**AI-Driven Economic Agent Decision-Making: Population Simulation and Policy Optimization**  
+  [RLChina Frontier Academic Forum (Issue 1)](https://mp.weixin.qq.com/s/kLYwF4mocvHR31mi0Skcqw), Changzhou, 2026.08  
+  *Hosted by Hua Luogeng Origin Academy & Institute of General Decision Intelligence; Chaired by Prof. Haifeng Zhang.* [[recap](https://mp.weixin.qq.com/s/kLYwF4mocvHR31mi0Skcqw)] [[announcement](https://mp.weixin.qq.com/s/vu_UekJBK2HVn4GczNKnag)]
+
+- <span class="role-tag role-tag-invited">Invited</span>**AI Agents for Economic Decision-Making: Simulation and Policy Optimization**  
   Beijing Institute for General Artificial Intelligence (BIGAI), 2025.12  
-  *Invited by Prof. Xue Feng*.
+  *Invited by Prof. Xue Feng.*
 
-- **AI Agents for Economic Decision-Making: Simulation and Policy Optimization**  
+- <span class="role-tag role-tag-invited">Invited</span>**AI Agents for Economic Decision-Making: Simulation and Policy Optimization**  
   School of Statistics and Data Science, Shanghai University of Finance and Economics (SUFE), 2025.11  
-  *Invited by Prof. Zhiheng Zhang*. [link](https://mp.weixin.qq.com/s/BR-ViylLEfajl9PQU3DIag)
+  *Invited by Prof. Zhiheng Zhang.* [[link](https://mp.weixin.qq.com/s/BR-ViylLEfajl9PQU3DIag)]
 
-- **AI Agents for Economic Decision-Making: Simulation and Policy Optimization**  
-  School of Computer and Artificial Intelligence, Shanghai University of Finance and Economics (SUFE), 2025.11  
-  [link](https://mp.weixin.qq.com/s/UOfA07YrIsvB4tgiGgNJ3Q)
+- <span class="role-tag role-tag-invited">Invited</span>**AI Agents for Economic Decision-Making: Simulation and Policy Optimization**  
+  School of Computing and Artificial Intelligence, Shanghai University of Finance and Economics (SUFE), 2025.11  
+  [[link](https://mp.weixin.qq.com/s/UOfA07YrIsvB4tgiGgNJ3Q)]
 
-- **EconGym: A Scalable AI Testbed with Diverse Economic Tasks**  
+- <span class="role-tag role-tag-invited">Invited</span>**EconGym: A Scalable AI Testbed with Diverse Economic Tasks**  
   [Conference on Machine Learning in Economics](https://liboecon.com/program.html), Peking University, 2025.6  
-  *Invited by Prof. Bo Li*.
+  *Invited by Prof. Bo Li.*
 
-- **Game-Theoretic Agents for Economic and Social Governance**  
+- <span class="role-tag role-tag-invited">Invited</span>**Game-Theoretic Agents for Economic and Social Governance**  
   [Dadao Forum (大道论坛)](../images/publications/shandong_talk.png), Shandong Institute of Business and Technology, 2025.03  
-  *Invited by Prof. Chongjin Wang*.
+  *Invited by Prof. Chongjin Wang.* [<a href="javascript:void(0)" onclick="openPosterLightbox('images/publications/shandong_talk.png', 'Dadao Forum · SDIBT (2025.03)', '')">poster</a>]
 
-- **Game-Theoretic Agents for Economic Problems**  
+- <span class="role-tag role-tag-invited">Invited</span>**Game-Theoretic Agents for Economic Problems**  
   Shanghai Jiao Tong University ([JHC Lecture Series](https://mp.weixin.qq.com/s/sHpYNGbdhmb1I_BALd9NXg)), 2024.12  
-  *Invited by Prof. Ying Wen*.
+  *Invited by Prof. Ying Wen.*
 
-- **Game-Theoretic Agents for Economic Problems**  
+- <span class="role-tag role-tag-invited">Invited</span>**Game-Theoretic Agents for Economic Problems**  
   Fudan University, 2024.12  
-  *Invited by Prof. Zhongyu Wei*.
+  *Invited by Prof. Zhongyu Wei.*
 
-- **TaxAI: A Dynamic Economic Simulator and Benchmark for Multi-Agent Reinforcement Learning**  
+- <span class="role-tag role-tag-invited">Invited</span>**TaxAI: A Dynamic Economic Simulator and Benchmark for Multi-Agent Reinforcement Learning**  
   International Conference on Distributed Artificial Intelligence (DAI 2024), 2024.12
 
 
 # 🏆 Awards
+* **Shanghai Natural Science Foundation (Rising-Star Program / 上海市启明星计划)**, Principal Investigator (RMB 500,000; ~6% acceptance rate, 300/5,000) · 2026
 * Outstanding Student Leader · 2024
 * Outstanding Merit Student · 2023
 * Outstanding Graduate of Beijing Colleges and Universities · 2021
 * Outstanding Undergraduate Thesis of Beijing Colleges and Universities · 2021
 * Meritorious Winner, Mathematical Contest in Modeling (MCM), USA · 2019
 * Second Prize, 10th 'Challenge Cup' Academic and Technological Works Competition for Beijing College Students · 2019
+
+<div class="poster-lightbox" id="posterLightbox" onclick="if(event.target.id==='posterLightbox') closePosterLightbox()">
+  <div class="poster-lightbox-inner">
+    <div class="poster-lightbox-header">
+      <h3 id="posterLightboxTitle">Poster Preview</h3>
+      <button type="button" class="poster-lightbox-close" onclick="closePosterLightbox()" aria-label="Close">×</button>
+    </div>
+    <div class="poster-lightbox-body">
+      <img id="posterLightboxImg" src="" alt="Poster Preview">
+    </div>
+    <div class="poster-lightbox-footer">
+      <span>Press Esc or click outside to close · Scroll to view tall posters</span>
+      <a id="posterLightboxLink" href="#" target="_blank" style="display:none; font-weight:600;">Open Event Link →</a>
+    </div>
+  </div>
+</div>
+
+<script>
+function scrollPosterCarousel(dir) {
+  var el = document.getElementById('posterCarousel');
+  if (el) el.scrollBy({ left: dir * 215, behavior: 'smooth' });
+}
+function openPosterLightbox(src, title, link) {
+  document.getElementById('posterLightboxImg').src = src;
+  document.getElementById('posterLightboxTitle').textContent = title;
+  var linkEl = document.getElementById('posterLightboxLink');
+  if (link) {
+    linkEl.href = link;
+    linkEl.style.display = 'inline';
+  } else {
+    linkEl.style.display = 'none';
+  }
+  document.getElementById('posterLightbox').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closePosterLightbox() {
+  document.getElementById('posterLightbox').classList.remove('open');
+  document.body.style.overflow = '';
+}
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') closePosterLightbox();
+});
+</script>
