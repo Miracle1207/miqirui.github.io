@@ -759,6 +759,7 @@ body {
     }
 
     .greedy-nav {
+        width: 100%;
         max-width: 100%;
         min-width: 0;
 
@@ -766,13 +767,20 @@ body {
             display: none !important;
         }
 
+        .visible-links {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            width: 100%;
+        }
+
         .hidden-links {
             display: none !important;
         }
 
         a {
-            margin-left: 0.6rem;
-            margin-right: 0.6rem;
+            margin-left: 0.55rem;
+            margin-right: 0.55rem;
         }
     }
 
