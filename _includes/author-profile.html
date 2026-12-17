@@ -31,7 +31,6 @@
       {% if author.email %}
         <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email</a></li>
       {% endif %}
-      <li><a href="https://econworlds.org/team" target="_blank" rel="noopener noreferrer"><i class="fas fa-fw fa-users" aria-hidden="true"></i> Team</a></li>
       {% if author.keybase %}
         <li><a href="https://keybase.io/{{ author.keybase }}"><i class="fas fa-fw fa-key" aria-hidden="true"></i> Keybase</a></li>
       {% endif %}
@@ -123,8 +122,28 @@
   </div>
 </div>
 
-<!-- 🌍 Visitor Map - ClustrMaps (narrowed) -->
-<div style="width: 100%; max-width: 190px; margin: 20px auto; text-align: center;">
+<!-- AI × Econ Team Entry Button -->
+<div style="margin: 14px 0 12px;">
+  <a href="https://econworlds.org/team" target="_blank" rel="noopener noreferrer"
+     style="display: inline-flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; max-width: 196px; padding: 9px 14px; border-radius: 10px; background: #155480; color: #ffffff !important; font-size: 0.85em; font-weight: 600; text-decoration: none; box-shadow: 0 4px 12px -6px rgba(18, 63, 103, 0.45);">
+    <span>AI × Econ Team</span>
+    <span aria-hidden="true">↗</span>
+  </a>
+</div>
+
+<!-- Visitor Counter (Busuanzi - works reliably in China & globally) -->
+<div style="width: 100%; max-width: 196px; margin: 10px 0 12px; padding: 8px 12px; border-radius: 10px; background: #f4f7fa; border: 1px solid rgba(30, 64, 112, 0.14); font-size: 0.76em; color: #4b5563; line-height: 1.6;">
+  <span id="busuanzi_container_site_uv" style="display: block;">
+    Visitors: <strong id="busuanzi_value_site_uv" style="color: #123f67;">--</strong>
+  </span>
+  <span id="busuanzi_container_site_pv" style="display: block;">
+    Page Views: <strong id="busuanzi_value_site_pv" style="color: #123f67;">--</strong>
+  </span>
+  <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+</div>
+
+<!-- 🌍 Visitor Map - ClustrMaps (preserved original counter) -->
+<div style="width: 100%; max-width: 196px; margin: 12px 0; text-align: center;">
   <script type='text/javascript' id='clustrmaps'
     src='https://cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=180&t=tt&d=Hd9S-0zexBCPPEBu1KrgPWc7WTvBOTc44nSdFm_qHOY&co=2d78ad&ct=ffffff&cmo=3acc3a&cmn=ff5353'>
   </script>
